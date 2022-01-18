@@ -1,6 +1,6 @@
 This is a different method to start the overlay: with this one you don't have to manually start the injector every time you start the game and you don't have a whole additional process and window running. It should also help people for whom the default injection method doesn't work.
 
-This one requires you to edit the Tekken executable and make the Overlay a dependency of Tekken, so Tekken will automatically load it itself as its dependency each time you run it. You will need to repeat this process once every time game's executable is updated: not every game patch, but almost every.
+This one requires you to edit the Tekken executable and make the Overlay a dependency of Tekken, so Tekken will automatically load the Overlay as its dependency each time you run it. You will need to repeat this process once every time game's executable is updated: not every game patch, but almost every.
 
 [Download Explorer Suite](https://ntcore.com/?page_id=388#:~:text=CFF%20Explorer%20was%20designed%20to,environment%20and%20a%20switchable%20interface.).
 
@@ -11,7 +11,7 @@ Copy the contents of the Tekken Overlay folder into the folder where `TekkenGame
 
 Make a backup of your `TekkenGame-Win64-Shipping.exe` in case something goes wrong and you need to recover the original.
 
-Open the Explorer Suite. Its' alternative name is CFF Explorer. Open the `TekkenGame-Win64-Shipping.exe` file in CFF Explorer:
+Open the Explorer Suite. Its alternative name is CFF Explorer. Open the `TekkenGame-Win64-Shipping.exe` file in CFF Explorer:
 
 ![](https://i.imgur.com/j6dSRqQ.png)
 
